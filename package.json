@@ -1,0 +1,10 @@
+{
+  "name": "novastrid-internship-tasks",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx parcel index.html --port 1234 --open",
+    "build": "npx parcel build index.html --dist-dir dist",
+    "start": "npx http-server dist -p 8000"
+  }
+}
